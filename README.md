@@ -245,7 +245,7 @@ Interfaz visual del sistema.
 # 📂 Estructura del proyecto
 
 ```bash
-JARVIS/
+Asistente-Servicio-Voz-JARVIS/
 │
 ├── display.py              # Interfaz web
 ├── main.py                 # Asistente principal
@@ -276,7 +276,7 @@ JARVIS/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/usuario/JARVIS.git
+git clone https://github.com/isairey/Asistente-Servicio-Voz-JARVIS.git
 ```
 
 ---
@@ -284,7 +284,7 @@ git clone https://github.com/usuario/JARVIS.git
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd JARVIS
+cd Asistente-Servicio-Voz-JARVIS
 ```
 
 ---
@@ -450,7 +450,7 @@ git push origin feature/nueva-funcionalidad
 
 <div align="center">
 
-## J.A.R.V.I.S Team
+##Isai Reyes - FullStack Developer
 
 Proyecto enfocado en asistentes virtuales inteligentes, reconocimiento de voz e integración con modelos de IA modernos 🚀
 
